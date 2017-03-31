@@ -1,0 +1,44 @@
+##Pokemon Go 0.59.2 + Galaxy Note 4 + Fake GPS go 6.2
+
+confirmed to work with the following combination
+
+* Samsung Galaxy Note 4: SM-N910C, Android 6.0.1 
+* Pokemon Go: 0.59.1, 0.59.2 (Android)
+* Fake Gps Go: Version 6.2 (2017/03/31). https://www.facebook.com/fakegpsgo/
+
+```
+Device name: Galaxy Note 4 (Exynos)   
+Model: SM-N910C  
+Region: XXV (Vietnam)   
+(Release date): 12:16:24 2017-03-02  
+PDA: N910CXXS2DQB3   
+CSC: N910COLB2DPE3   
+OS: Android   
+Version: 6.0.1 
+```
+
+## How to
+
+1. Flash Note 4 with N910CXXS2DQB3 + N910COLB2DPE3 ROME
+2. Install Fake Gps Go (6.2) (from .apk, this app has been removed from Google Play)
+3. Set Fake Gps Go as the "Mock localtion" App. Run it
+4. Install Pokemon Go (0.59.2)
+5. Now it works
+
+## Notes
+
+1. The combination about works
+2. It should works for ROM without GPS security patches 
+3. Any ROM without GPS fix (from Google) should work
+4. It is not the app (Fake Gps Go) fault, you get "Failed to detect location" because of the GPS fix
+5. Samsung ROMs (probably applies for other vendors as well) prior to 2017/03/02 should work 
+6. For Samsung Galaxy Note 4, from 2017/03/24, the following patch/update fixes the GPS bugs (therefore, GPS spoofing, for example with Fake Gps Go (6.2) stops working from this patch): "Galaxy Note 4 (Exynos)   SM-N910C  XXV   14:50:31  2017-03-24  N910CXXU2DQC2   N910COLB2DPE3   Android   6.0.1"
+
+
+## References
+* ROM for Samsung * (in Vietnam): https://s-update.samsungvn.com/?model=SM-N910C
+* ROM for Samsung devices: https://www.sammobile.com/firmwares/database/SM-N910C/XXV/
+* Google fixes GPS bugs in their Android codebase (includes 7.1, 6.0.1): https://pokemongohub.net/android-7-1-security-update-disables-gps-spoofing-pokemon-go/
+* Google: How to flash (Samsung) ROM with odin3
+* Google: How to turn on Developer settings in Android (6.0-ish)
+* Google: How to set Mock location on Android (6.0-ish)
