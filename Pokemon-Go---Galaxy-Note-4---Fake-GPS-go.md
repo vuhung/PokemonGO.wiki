@@ -33,7 +33,8 @@ Version: 6.0.1
 4. It is not the app (Fake Gps Go) fault, you get "Failed to detect location" because of the GPS fix (from Google) has been applied by your mobile vendor on your phone
 5. Samsung ROMs (6.0.1-ish) (probably applies for other vendors as well) prior to 2017/03/02 should work 
 6. For Samsung Galaxy Note 4, from 2017/03/24, the following patch/update fixes the GPS bugs (therefore, GPS spoofing, for example with Fake Gps Go (6.2) stops working from this patch): "Galaxy Note 4 (Exynos)   SM-N910C  XXV   14:50:31  2017-03-24  N910CXXU2DQC2   N910COLB2DPE3   Android   6.0.1"
-
+7. I think this method works for other Samsung models. Please make a try and share your successes. 
+8. I think this method also works for another smartphone vendors such as LG, Sony. Please make a try and share your successes. 
 
 ## References
 * ROM for Samsung * (in Vietnam): https://s-update.samsungvn.com/?model=SM-N910C
@@ -42,3 +43,7 @@ Version: 6.0.1
 * Google: How to flash (Samsung) ROM with odin3
 * Google: How to turn on Developer settings in Android (6.0-ish)
 * Google: How to set Mock location on Android (6.0-ish)
+
+## Licenses
+
+This document is licensed under BY-SA – Attribution-ShareAlike. Feel free to share, fork.
