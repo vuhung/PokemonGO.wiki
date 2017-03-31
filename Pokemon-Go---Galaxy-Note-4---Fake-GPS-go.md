@@ -1,4 +1,4 @@
-##Pokemon Go 0.59.2 + Galaxy Note 4 + Fake GPS go 6.2
+## Pokemon Go 0.59.2 + Galaxy Note 4 + Fake GPS go 6.2
 
 confirmed to work with the following combination
 
