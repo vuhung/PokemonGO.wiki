@@ -35,11 +35,14 @@ Version: 6.0.1
 6. For Samsung Galaxy Note 4, from 2017/03/24, the following patch/update fixes the GPS bugs (therefore, GPS spoofing, for example with Fake Gps Go (6.2) stops working from this patch): "Galaxy Note 4 (Exynos)   SM-N910C  XXV   14:50:31  2017-03-24  N910CXXU2DQC2   N910COLB2DPE3   Android   6.0.1"
 7. I think this method works for other Samsung models. Please make a try and share your successes. 
 8. I think this method also works for another smartphone vendors such as LG, Sony. Please make a try and share your successes. 
+9. As of 2017/04/01, Fake GPS Go has been deleted from Google Play. The author of the app says the app is safe and the reason why Fake GPS Go is removed from Google Play is that it exploits a security hole of the Android OS. Fake GPS Go is not open source, you need to trust the app, the author that the app is safe and ignore the warning ("harmful"). 
+10. Alternatively, you can use old versions of Fake GPS go (instead of using latest .apk which is not on Google Play)
 
 ## References
 * ROM for Samsung * (in Vietnam): https://s-update.samsungvn.com/?model=SM-N910C
 * ROM for Samsung devices: https://www.sammobile.com/firmwares/database/SM-N910C/XXV/
 * Google fixes GPS bugs in their Android codebase (includes 7.1, 6.0.1): https://pokemongohub.net/android-7-1-security-update-disables-gps-spoofing-pokemon-go/
+* Old versions of Fake GPS Go: https://apkpure.com/fake-gps-joystick/es.excellentapps.fakegpsgo
 * Google: How to flash (Samsung) ROM with odin3
 * Google: How to turn on Developer settings in Android (6.0-ish)
 * Google: How to set Mock location on Android (6.0-ish)
