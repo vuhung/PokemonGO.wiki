@@ -37,12 +37,14 @@ Version: 6.0.1
 8. I think this method also works for another smartphone vendors such as LG, Sony. Please make a try and share your successes. 
 9. As of 2017/04/01, Fake GPS Go has been deleted from Google Play. The author of the app says the app is safe and the reason why Fake GPS Go is removed from Google Play is that it exploits a security hole of the Android OS. Fake GPS Go is not open source, you need to trust the app, the author that the app is safe and ignore the warning ("harmful"). 
 10. Alternatively, you can use old versions of Fake GPS go (instead of using latest .apk which is not on Google Play)
+11. What I do here is with a non-rooted Android
 
 ## References
 * ROM for Samsung * (in Vietnam): https://s-update.samsungvn.com/?model=SM-N910C
 * ROM for Samsung devices: https://www.sammobile.com/firmwares/database/SM-N910C/XXV/
 * Google fixes GPS bugs in their Android codebase (includes 7.1, 6.0.1): https://pokemongohub.net/android-7-1-security-update-disables-gps-spoofing-pokemon-go/
 * Old versions of Fake GPS Go: https://apkpure.com/fake-gps-joystick/es.excellentapps.fakegpsgo
+* Fake GPS Go FAQ: http://www.excelenteapps.com/fakegps/frequently-asked-questions-faq/
 * Google: How to flash (Samsung) ROM with odin3
 * Google: How to turn on Developer settings in Android (6.0-ish)
 * Google: How to set Mock location on Android (6.0-ish)
