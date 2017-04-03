@@ -1,10 +1,10 @@
-## Pokemon Go 0.59.2 + Galaxy Note 4 + Fake GPS go 6.2
+## Pokemon Go 0.59.2 + Galaxy Note 4 + Fake GPS go 5.6
 
 confirmed to work with the following combination
 
 * Samsung Galaxy Note 4: SM-N910C, Android 6.0.1 
 * Pokemon Go: 0.59.1, 0.59.2 (Android)
-* Fake Gps Go: Version 6.2 (2017/03/31). https://www.facebook.com/fakegpsgo/
+* Fake Gps Go: Version 5.6
 
 ```
 Device name: Galaxy Note 4 (Exynos)   
@@ -38,6 +38,8 @@ Version: 6.0.1
 9. As of 2017/04/01, Fake GPS Go has been deleted from Google Play. The author of the app says the app is safe and the reason why Fake GPS Go is removed from Google Play is that it exploits a security hole of the Android OS. Fake GPS Go is not open source, you need to trust the app, the author that the app is safe and ignore the warning ("harmful"). 
 10. Alternatively, you can use old versions of Fake GPS go (instead of using latest .apk which is not on Google Play)
 11. What I do here is with a non-rooted Android
+12. Many virus scanners detect Fake GPS Go version 6.2 and 6.5 as malware/virus. The author says it is safe to use and that the reason why Fake GPS Go 6.2/6.5 is detected as a malware is "exploit" (making use) of Android bugs
+13. You can use Fake GPS Go version 5.6 as well (works with Pokemon Go 0.59.2, Android 6.0.1). No malware alerts detected. 
 
 ## References
 * ROM for Samsung * (in Vietnam): https://s-update.samsungvn.com/?model=SM-N910C
