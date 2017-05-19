@@ -8,3 +8,6 @@
 * 21.0049916,105.7852884: Trung tâm hội nghị quốc gia
 * 21.0357172,105.8376558: Hoàng Thành
 * 21.0650749,105.7835396: Công viên Hoà Bình
+
+Singapore 
+* Yishun Park 1.4243861,103.8414344
