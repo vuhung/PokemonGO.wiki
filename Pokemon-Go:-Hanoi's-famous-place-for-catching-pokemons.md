@@ -15,3 +15,4 @@
 * Shinjuku Gyoen National Park, Tokyo, Japan: 35.684895044528794, -139.70996975898743,
 
 https://pokelifehacks.com/best-pokemon-go-bot-locations/
+https://www.tripzilla.com/pokemon-go-singapore-places/42333
