@@ -9,5 +9,9 @@
 * 21.0357172,105.8376558: Hoàng Thành
 * 21.0650749,105.7835396: Công viên Hoà Bình
 
-Singapore 
-* Yishun Park 1.4243861,103.8414344
+* Singapore Yishun Park 1.4243861,103.8414344
+* Dortmund 51.491110,6.880810
+* For Central Park, NY 40.764892, -73.972669
+* Shinjuku Gyoen National Park, Tokyo, Japan: 35.684895044528794, -139.70996975898743,
+
+https://pokelifehacks.com/best-pokemon-go-bot-locations/
