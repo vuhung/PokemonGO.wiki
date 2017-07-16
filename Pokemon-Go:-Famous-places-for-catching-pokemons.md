@@ -10,6 +10,13 @@
 * 21.0357172,105.8376558: Hoàng Thành
 * 21.0650749,105.7835396: Công viên Hoà Bình
 
+# Tokyo 
+* Meiji Jingu Machop 35.673311, 139.698676
+* Shibuya (good for spoofers): 35.6583041, 139.7009492
+* Tokyo Station: 35.6811673,139.7648576
+* Kinshicho Station (good for spoofers): 35.6971485,139.8115918
+* Tokyo Disney (good for bots) 35.633511709084274, 139.87992525100708
+
 # Worldwide
 
 * Singapore Yishun Park 1.4243861,103.8414344
@@ -37,6 +44,7 @@
 * COPENHAGEN (OUR NEW FAVE) = 55.662546,12.561794
 * Bromley High street start 51.408788,0.014204
 * JAPAN, NAKA WARD = 35.166847 , 136.90336
+
 
 https://pokelifehacks.com/best-pokemon-go-bot-locations/
 https://www.tripzilla.com/pokemon-go-singapore-places/42333
