@@ -16,6 +16,15 @@
 * Tokyo Station: 35.6811673,139.7648576
 * Kinshicho Station (good for spoofers): 35.6971485,139.8115918
 * Tokyo Disney (good for bots) 35.633511709084274, 139.87992525100708
+* Tokyo Dome 35.7052, 139.7549
+
+# Singapore
+
+* Sentosa 1.24581115,103.8260187
+* Fort Canning Park 1.29122821,103.8471233
+* Botanic Garden 1.31759184,103.81578461
+* Yishun Park 1.4190688,103.6948771
+* National University of Singapore 1.28926244,103.77947342
 
 # Worldwide
 
