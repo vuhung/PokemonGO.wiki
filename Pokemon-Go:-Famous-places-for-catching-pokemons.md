@@ -11,12 +11,12 @@
 * 21.0650749,105.7835396: Công viên Hoà Bình
 
 # Tokyo 
-* Meiji Jingu Machop 35.673311, 139.698676
+* Meiji Jing + Yoyogi Park 35.673311, 139.698676
 * Shibuya (good for spoofers): 35.6583041, 139.7009492
 * Tokyo Station: 35.6811673,139.7648576
 * Kinshicho Station (good for spoofers): 35.6971485,139.8115918
 * Tokyo Disney (good for bots) 35.633511709084274, 139.87992525100708
-* Tokyo Dome 35.7052, 139.7549
+* Tokyo Dome 35.7052, 139.7549 (best for bot, I reach 36K XP/h stable after 1.3 hours running)
 
 # Singapore
 
