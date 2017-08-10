@@ -10,6 +10,14 @@
 * 21.0357172,105.8376558: Hoàng Thành
 * 21.0650749,105.7835396: Công viên Hoà Bình
 
+# Taiwan 
+
+* Taiwan Xinsheng Park: 25.0702211890867,121.529640652552
+* Taipei Youth Park: 25.0288915,121.5072761
+* Beitou Park: 25.1352627,121.5064445
+* Taipei Zoo: 24.9981939,121.5825337
+* Zhongshan Park: 25.0393943,121.5589054
+
 # Tokyo 
 * Meiji Jing + Yoyogi Park 35.673311, 139.698676
 * Shibuya (good for spoofers): 35.6583041, 139.7009492
