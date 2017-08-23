@@ -62,6 +62,52 @@
 * Bromley High street start 51.408788,0.014204
 * JAPAN, NAKA WARD = 35.166847 , 136.90336
 
+# Pokemon Go Maps 
+
+London PoGO Map:
+https://londonpogomap.com/#filter
+NYC PoGO Map:
+https://nycpokemap.com/
+Singapore PoGO Map:
+https://sgpokemap.com/
+Las Vegas PoGO Map:
+https://vegaspokemap.com/
+Seattle PoGO Map:
+https://seapokemap.com/#filter
+Seoul Korea PoGO Map:
+https://seoulpokemap.com/
+South/Busan Korea PoGO Map:
+https://busanpokemap.com/ 
+Philadelphia PoGO Map:
+https://phillypokemap.com/ 
+Houston PoGO Map:
+https://houstonpokemap.com/
+Boston PoGO Map:
+https://bostonpogomap.com/ 
+Chicago PoGO Map:
+https://chipokemap.com/ 
+Vancouver PoGO Map:
+https://vanpokemap.com/ 
+Toronto PoGO Map:
+https://torpokemap.com/ 
+Montreal PoGO Map:
+https://montrealpokemap.com/ 
+Sydney PoGO Map:
+https://sydneypogomap.com/ 
+Melbourne PoGO Map:
+https://melpogomap.com/
+Australia PoGO Map:
+https://valleymap.xyz/map.php
+Taiwan PoGO Map:
+https://pkget.com/
+Taiwan PoGO Map:
+https://wecatchpokemon.cdstud.io/
+Switzerland PoGO Map:
+https://pg.festzeit.ch/
+South America Region PoGO Map(s):
+https://beirutescan.com/
+Germany PoGo Map:
+https://gomap.eu/
 
 https://pokelifehacks.com/best-pokemon-go-bot-locations/
 https://www.tripzilla.com/pokemon-go-singapore-places/42333
