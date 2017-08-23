@@ -64,28 +64,28 @@
 
 # Pokemon Go Maps 
 
-* 1. London PoGO Map: https://londonpogomap.com/#filter
-* 1. NYC PoGO Map: https://nycpokemap.com/
-* 1. Singapore PoGO Map: https://sgpokemap.com/
-* 1. Las Vegas PoGO Map: https://vegaspokemap.com/
-* 1. Seattle PoGO Map: https://seapokemap.com/#filter
-* 1. Seoul Korea PoGO Map: https://seoulpokemap.com/
-* 1. South/Busan Korea PoGO Map: https://busanpokemap.com/ 
-* 1. Philadelphia PoGO Map: https://phillypokemap.com/ 
-* 1. Houston PoGO Map: https://houstonpokemap.com/
-* 1. Boston PoGO Map: https://bostonpogomap.com/ 
-* 1. Chicago PoGO Map: https://chipokemap.com/ 
-* 1. Vancouver PoGO Map: https://vanpokemap.com/ 
-* 1. Toronto PoGO Map: https://torpokemap.com/ 
-* 1. Montreal PoGO Map: https://montrealpokemap.com/ 
-* 1. Sydney PoGO Map: https://sydneypogomap.com/ 
-* 1. Melbourne PoGO Map: https://melpogomap.com/
-* 1. Australia PoGO Map: https://valleymap.xyz/map.php
-* 1. Taiwan PoGO Map: https://pkget.com/
-* 1. Taiwan PoGO Map: https://wecatchpokemon.cdstud.io/
-* 1. Switzerland PoGO Map: https://pg.festzeit.ch/
-* 1. South America Region PoGO Map(s): https://beirutescan.com/
-* 1. Germany PoGo Map: https://gomap.eu/
+* London PoGO Map: https://londonpogomap.com/#filter
+* NYC PoGO Map: https://nycpokemap.com/
+* Singapore PoGO Map: https://sgpokemap.com/
+* Las Vegas PoGO Map: https://vegaspokemap.com/
+* Seattle PoGO Map: https://seapokemap.com/#filter
+* Seoul Korea PoGO Map: https://seoulpokemap.com/
+* South/Busan Korea PoGO Map: https://busanpokemap.com/ 
+* Philadelphia PoGO Map: https://phillypokemap.com/ 
+* Houston PoGO Map: https://houstonpokemap.com/
+* Boston PoGO Map: https://bostonpogomap.com/ 
+* Chicago PoGO Map: https://chipokemap.com/ 
+* Vancouver PoGO Map: https://vanpokemap.com/ 
+* Toronto PoGO Map: https://torpokemap.com/ 
+* Montreal PoGO Map: https://montrealpokemap.com/ 
+* Sydney PoGO Map: https://sydneypogomap.com/ 
+* Melbourne PoGO Map: https://melpogomap.com/
+* Australia PoGO Map: https://valleymap.xyz/map.php
+* Taiwan PoGO Map: https://pkget.com/
+* Taiwan PoGO Map: https://wecatchpokemon.cdstud.io/
+* Switzerland PoGO Map: https://pg.festzeit.ch/
+* South America Region PoGO Map(s): https://beirutescan.com/
+* Germany PoGo Map: https://gomap.eu/
 
 # Ref.
 https://pokelifehacks.com/best-pokemon-go-bot-locations/
