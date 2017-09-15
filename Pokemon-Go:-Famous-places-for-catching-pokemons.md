@@ -34,6 +34,14 @@
 * Yishun Park 1.4190688,103.6948771
 * National University of Singapore 1.28926244,103.77947342
 
+# Brazil (Sau Paulo)
+
+Do you want heracross (that doesn't nest)?
+
+Parque Ilirapuera: -23.58809347,-46.65597439
+Aclimação: -23.57505997,-46.62820816
+Sau Paulo center: -23.55080864,-46.63350284
+
 # Worldwide
 
 * Denmark Fisketovet (40 pokestops, good for spoofer, not botter) 55.66154858213569,12.561036609113216
