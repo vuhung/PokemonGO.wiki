@@ -1,6 +1,6 @@
 (Some) sponsored gym locations
 
-# Japan: Mcdonalds sponsored gyms in japan/ マクドナルド:
+# Japan: Mc Donalds sponsored gyms/マクドナルド:
 
 1. 大門店            35.656746, 139.753861
 1. 銀座アイタワー店    35.672386, 139.768074
