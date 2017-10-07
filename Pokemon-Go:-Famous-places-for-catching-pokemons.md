@@ -39,9 +39,9 @@
 
 Do you want heracross (that doesn't nest)?
 
-Parque Ilirapuera: -23.58809347,-46.65597439
-Aclimação: -23.57505997,-46.62820816
-Sau Paulo center: -23.55080864,-46.63350284
+* Parque Ilirapuera: -23.58809347,-46.65597439
+* Aclimação: -23.57505997,-46.62820816
+* Sau Paulo center: -23.55080864,-46.63350284
 
 # Worldwide
 
