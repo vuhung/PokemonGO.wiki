@@ -49,6 +49,7 @@ Do you want heracross (that doesn't nest)?
 * Paris (50+ pokestops) 48.891102, 2.242101
 * German Dortmund 56 pokestops 51.49194859924146, 6.8803596496582
 * Singapore Yishun Park 1.4243861,103.8414344
+* Las Vegas center 36.170333,-115.141569
 
 * For Central Park, NY 40.764892, -73.972669
 * Shinjuku Gyoen National Park, Tokyo, Japan: 35.684895044528794, -139.70996975898743,
