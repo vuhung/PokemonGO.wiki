@@ -11,15 +11,16 @@
 # Ex raid invited in the past
 
 1. Núi Nùng: 21.039994,105.830157
-1. Quán Thánh
-1. Potomac
-1. B52
-1. Thư Viện Hoàn Kiếm
-1. Urn2
-1. Công viên Hoà Bình
-1. Flower Park
-1. Công viên Thanh Nhàn
-1. Bảo tàng lịch sử
+1. Quán Thánh: 21.043024,105.835716
+1. Potomac: 21.043616,105.834757
+1. B52: 21.035495,105.82604
+1. Thư Viện Hoàn Kiếm: 21.027503,105.849551
+1. Urn2: 21.010294,105.786462
+1. Công viên Hoà Bình: (TBD) 21.063135954676582,105.78836721906556
+1. Flower Park: 21.023326,105.857106
+1. Công viên Thanh Nhàn: 21.004345,105.856585
+1. Bảo tàng lịch sử: 21.024884,105.85991
+1. Lăng Hồ Chí Minh: 21.036722,105.834737
 
 # Japan: Mc Donalds sponsored gyms/マクドナルド:
 
