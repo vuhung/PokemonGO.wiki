@@ -7,6 +7,9 @@
 1. Khâm Thiên: 21.019232, 105.8342410
 1. Cầu Giấy: 21.034776, 105.7952520
 1. Kim Mã: 21.029217, 105.8247760
+
+# Ex raid invited in the past
+
 1. Núi Nùng: 21.039994,105.830157
 1. Quán Thánh
 1. Potomac
