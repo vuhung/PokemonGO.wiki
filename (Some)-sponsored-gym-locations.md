@@ -8,19 +8,24 @@
 1. Cầu Giấy: 21.034776, 105.7952520
 1. Kim Mã: 21.029217, 105.8247760
 
-# Ex raid invited in the past
+# Ex raid invited in the past, Park gyms 
 
 1. Núi Nùng: 21.039994,105.830157
 1. Quán Thánh: 21.043024,105.835716
 1. Potomac: 21.043616,105.834757
-1. B52: 21.035495,105.82604
+1. Tượng đài chiến thắng B52: 21.035495,105.82604
 1. Thư Viện Hoàn Kiếm: 21.027503,105.849551
-1. Urn2: 21.010294,105.786462
+1. Urn2 Bảo tàng Hà Nội: 21.010294,105.786462
 1. Công viên Hoà Bình: (TBD) 21.063135954676582,105.78836721906556
 1. Flower Park: 21.023326,105.857106
 1. Công viên Thanh Nhàn: 21.004345,105.856585
 1. Bảo tàng lịch sử: 21.024884,105.85991
 1. Lăng Hồ Chí Minh: 21.036722,105.834737
+1. Jose martine (DH dược): 21.021492,105.857775
+1. The great drum Văn Miếu: 21.027449,105.835279
+1. Gò Đống Đa: 21.011491,105.824866
+1. Play ground of Wire công viên câu giấy: 21.029422,105.79023
+1. Metal fountain Hồ Thuyền Quang: 21.018622,105.847337
 
 # Japan: Mc Donalds sponsored gyms/マクドナルド:
 
