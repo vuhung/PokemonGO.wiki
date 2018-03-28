@@ -26,6 +26,8 @@
 1. Gò Đống Đa: 21.011491,105.824866
 1. Play ground of Wire công viên câu giấy: 21.029422,105.79023
 1. Metal fountain Hồ Thuyền Quang: 21.018622,105.847337
+1. Tượng đài Lý Thái Tổ: 21.02748,105.854537
+1. Bảo tàng lịch sử: 21.024884,105.85991
 
 # Japan: Mc Donalds sponsored gyms/マクドナルド:
 
