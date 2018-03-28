@@ -1,5 +1,23 @@
 (Some) sponsored gym locations
 
+# Vietnam, Hanoi: Lotteria Gym @ Hanoi
+
+1. Đại Cồ Việt 21.008842, 105.8505720
+1. Bạch Mai: 20.998276, 105.8502750
+1. Khâm Thiên: 21.019232, 105.8342410
+1. Cầu Giấy: 21.034776, 105.7952520
+1. Kim Mã: 21.029217, 105.8247760
+1. Núi Nùng: 21.039994,105.830157
+1. Quán Thánh
+1. Potomac
+1. B52
+1. Thư Viện Hoàn Kiếm
+1. Urn2
+1. Công viên Hoà Bình
+1. Flower Park
+1. Công viên Thanh Nhàn
+1. Bảo tàng lịch sử
+
 # Japan: Mc Donalds sponsored gyms/マクドナルド:
 
 1. 大門店            35.656746, 139.753861
@@ -18,14 +36,6 @@
 1. 池袋北口店        35.731557, 139.712831
 1. 平井店            35.706420, 139.843248
 1. 新橋日比谷口店        35.667570, 139.757344
-
-# Vietnam, Hanoi: Lotteria Gym @ Hanoi
-
-1. Đại Cồ Việt 21.008842, 105.8505720
-1. Bạch Mai: 20.998276, 105.8502750
-1. Khâm Thiên: 21.019232, 105.8342410
-1. Cầu Giấy: 21.034776, 105.7952520
-1. Kim Mã: 21.029217, 105.8247760
 
 # Vietnam, Saigon: Lotteria Gym @ Saigon
 
