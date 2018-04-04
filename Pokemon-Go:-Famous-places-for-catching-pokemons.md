@@ -51,6 +51,8 @@ Do you want heracross (that doesn't nest)?
 * Singapore Yishun Park 1.4243861,103.8414344
 * Las Vegas center 36.170333,-115.141569
 
+* Korea Busan gym "forest" (too many gyms) 35.154337,129.060474 
+
 * For Central Park, NY 40.764892, -73.972669
 * Shinjuku Gyoen National Park, Tokyo, Japan: 35.684895044528794, -139.70996975898743,
 * SYDNEY AUS = -33.868820,151.209296
