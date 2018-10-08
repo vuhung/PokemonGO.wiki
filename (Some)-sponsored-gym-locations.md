@@ -24,6 +24,23 @@
 1. 21.018622,105.847337	Metail Foundtain	ex gym
 1. 21.02748,105.854537	Ly Thai To	ex gym
 
+# Vietnam, Ho Chi Minh city 
+
+* Lotteria Nguyễn Tri Phương HCM: 10.752760, 106.669583
+* Lotteria Nguyễn Tất Thành HCM: 10.761549, 106.709831
+* Lotteria Nguyễn Trãi HCM: 10.757094, 106.678092
+* Lotteria Trần Quang Khải HCM: 10.791777, 106.691363
+* Lotteria Ngô Gia Tự HCM: 10.769241, 106.675443
+* Lotteria Cộng Hòa HCM: 10.801734, 106.647344
+* Lotteria Độc Lập Tân Phú HCM: 10.791672, 106.637039
+* Lotteria Phan Đăng Lưu HCM: 10.803212, 106.692493
+* Lotteria Bạch Đằng HCM: 10.803755, 106.701504
+* Lotteria Lý Chính Thắng HCM: 10.77949, 106.682145
+* Lotteria Bàu Cát HCM: 10.792594, 106.641799
+* Lotteria CMT8 HCM: 10.788421, 106.661905
+* Lotteria Phú Mỹ Hưng HCM: 10.728176, 106.708533
+* Lotteria Lê Văn Việt HCM: 10.847089, 106.776601
+
 # Japan: Mc Donalds sponsored gyms/マクドナルド:
 
 1. 大門店            35.656746, 139.753861
