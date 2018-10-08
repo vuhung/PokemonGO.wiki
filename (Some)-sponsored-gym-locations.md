@@ -2,27 +2,27 @@
 
 # Vietnam, Hanoi 
 
-1. 21.008842, 105.8505720	Lotteria Dai Co Viet	sponsored and ex gym
-1. 20.998276, 105.8502750	Lotteria Bach Mai	sponsored and ex gym
-1. 21.019232, 105.8342410	Lotteria Kham Thien	sponsored and ex gym
-1. 21.034776, 105.7952520	Lotteria Cau Giay	sponsored and ex gym
-1. 21.029217, 105.8247760	Lotteria Kim Ma	sponsored and ex gym
-1. 21.039994,105.830157	Nui Nung	ex gym
-1. 21.043024,105.835716	Quan Thanh	ex gym
-1. 21.043616,105.834757	Potomac	ex gym
-1. 21.027503,105.849551	Thu vien Hoan Kiem	ex gym
-1. 21.010294,105.786462	Urn2	ex gym
-1. 21.0631,105.7883	Hoa Binh Park	ex gym
-1. 21.023326,105.857106	Flower Park	ex gym
-1. 21.004345,105.856585	Thanh Nhan Park	ex gym
-1. 21.024884,105.85991	Historical Museum (Bao Tang Lich Su)	ex gym
-1. 21.036722,105.834737	Ho Chi Minh Mausoleum	ex gym
-1. 21.021492,105.857775	Jose	ex gym
-1. 21.027449,105.835279	Van Mieu	ex gym
-1. 21.011491,105.824866	Go Dong Da	ex gym
-1. 21.029422,105.79023,vccg	Play Ground of Wires (Cau Giay Park)	ex gym
-1. 21.018622,105.847337	Metail Foundtain	ex gym
-1. 21.02748,105.854537	Ly Thai To	ex gym
+* 21.008842, 105.8505720	Lotteria Dai Co Viet	sponsored and ex gym
+* 20.998276, 105.8502750	Lotteria Bach Mai	sponsored and ex gym
+* 21.019232, 105.8342410	Lotteria Kham Thien	sponsored and ex gym
+* 21.034776, 105.7952520	Lotteria Cau Giay	sponsored and ex gym
+* 21.029217, 105.8247760	Lotteria Kim Ma	sponsored and ex gym
+* 21.039994,105.830157	Nui Nung	ex gym
+* 21.043024,105.835716	Quan Thanh	ex gym
+* 21.043616,105.834757	Potomac	ex gym
+* 21.027503,105.849551	Thu vien Hoan Kiem	ex gym
+* 21.010294,105.786462	Urn2	ex gym
+* 21.0631,105.7883	Hoa Binh Park	ex gym
+* 21.023326,105.857106	Flower Park	ex gym
+* 21.004345,105.856585	Thanh Nhan Park	ex gym
+* 21.024884,105.85991	Historical Museum (Bao Tang Lich Su)	ex gym
+* 21.036722,105.834737	Ho Chi Minh Mausoleum	ex gym
+* 21.021492,105.857775	Jose	ex gym
+* 21.027449,105.835279	Van Mieu	ex gym
+* 21.011491,105.824866	Go Dong Da	ex gym
+* 21.029422,105.79023,vccg	Play Ground of Wires (Cau Giay Park)	ex gym
+* 21.018622,105.847337	Metail Foundtain	ex gym
+* 21.02748,105.854537	Ly Thai To	ex gym
 
 # Vietnam, Ho Chi Minh city 
 
