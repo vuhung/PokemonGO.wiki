@@ -1,33 +1,28 @@
 (Some) sponsored gym locations
 
-# Vietnam, Hanoi: Lotteria Gym @ Hanoi
+# Vietnam, Hanoi 
 
-1. Đại Cồ Việt 21.008842, 105.8505720
-1. Bạch Mai: 20.998276, 105.8502750
-1. Khâm Thiên: 21.019232, 105.8342410
-1. Cầu Giấy: 21.034776, 105.7952520
-1. Kim Mã: 21.029217, 105.8247760
-
-# Ex raid invited in the past, Park gyms 
-
-1. Núi Nùng: 21.039994,105.830157
-1. Quán Thánh: 21.043024,105.835716
-1. Potomac: 21.043616,105.834757
-1. Tượng đài chiến thắng B52: 21.035495,105.82604
-1. Thư Viện Hoàn Kiếm: 21.027503,105.849551
-1. Urn2 Bảo tàng Hà Nội: 21.010294,105.786462
-1. Công viên Hoà Bình: (TBD) 21.063135954676582,105.78836721906556
-1. Flower Park: 21.023326,105.857106
-1. Công viên Thanh Nhàn: 21.004345,105.856585
-1. Bảo tàng lịch sử: 21.024884,105.85991
-1. Lăng Hồ Chí Minh: 21.036722,105.834737
-1. Jose martine (DH dược): 21.021492,105.857775
-1. The great drum Văn Miếu: 21.027449,105.835279
-1. Gò Đống Đa: 21.011491,105.824866
-1. Play ground of Wire công viên câu giấy: 21.029422,105.79023
-1. Metal fountain Hồ Thuyền Quang: 21.018622,105.847337
-1. Tượng đài Lý Thái Tổ: 21.02748,105.854537
-1. Bảo tàng lịch sử: 21.024884,105.85991
+1. 21.008842, 105.8505720	Lotteria Dai Co Viet	sponsored and ex gym
+1. 20.998276, 105.8502750	Lotteria Bach Mai	sponsored and ex gym
+1. 21.019232, 105.8342410	Lotteria Kham Thien	sponsored and ex gym
+1. 21.034776, 105.7952520	Lotteria Cau Giay	sponsored and ex gym
+1. 21.029217, 105.8247760	Lotteria Kim Ma	sponsored and ex gym
+1. 21.039994,105.830157	Nui Nung	ex gym
+1. 21.043024,105.835716	Quan Thanh	ex gym
+1. 21.043616,105.834757	Potomac	ex gym
+1. 21.027503,105.849551	Thu vien Hoan Kiem	ex gym
+1. 21.010294,105.786462	Urn2	ex gym
+1. 21.0631,105.7883	Hoa Binh Park	ex gym
+1. 21.023326,105.857106	Flower Park	ex gym
+1. 21.004345,105.856585	Thanh Nhan Park	ex gym
+1. 21.024884,105.85991	Historical Museum (Bao Tang Lich Su)	ex gym
+1. 21.036722,105.834737	Ho Chi Minh Mausoleum	ex gym
+1. 21.021492,105.857775	Jose	ex gym
+1. 21.027449,105.835279	Van Mieu	ex gym
+1. 21.011491,105.824866	Go Dong Da	ex gym
+1. 21.029422,105.79023,vccg	Play Ground of Wires (Cau Giay Park)	ex gym
+1. 21.018622,105.847337	Metail Foundtain	ex gym
+1. 21.02748,105.854537	Ly Thai To	ex gym
 
 # Japan: Mc Donalds sponsored gyms/マクドナルド:
 
