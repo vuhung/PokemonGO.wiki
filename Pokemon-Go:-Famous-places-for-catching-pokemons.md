@@ -11,6 +11,23 @@
 * 21.0404937,105.796677: Công viên Nghĩa Đô
 * 21.038588, 105.7835930: Chùa Thánh Chúa
 
+# Asia
+35.157307,129.055240 Busan, South Korea
+33.590355,130.401718 Fukuoka, Japan
+37.566535,126.977969 Seoul, South Korea
+35.165134,136.907745 Pokémon Gym, Japan
+
+# Europe
+51.510077,-0.123853 London, United Kingdom
+48.892074,2.238584 Paris, France
+40.423557,-3.712066 Madrid, Spain
+51.48986,6.875331 Oberhausen, Germany
+
+# America
+40.759002,-73.985031 Times Square, NYC
+37.7858480,-122.4247290 San Francisco, USA
+34.0217860,-118.4947350 Santa Monica, USA
+
 # Taiwan 
 
 * Taiwan Xinsheng Park: 25.0702211890867,121.529640652552
@@ -76,29 +93,6 @@ Do you want heracross (that doesn't nest)?
 
 # Pokemon Go Maps 
 
-* London PoGO Map: https://londonpogomap.com/#filter
-* NYC PoGO Map: https://nycpokemap.com/
 * Singapore PoGO Map: https://sgpokemap.com/
-* Las Vegas PoGO Map: https://vegaspokemap.com/
-* Seattle PoGO Map: https://seapokemap.com/#filter
-* Seoul Korea PoGO Map: https://seoulpokemap.com/
-* South/Busan Korea PoGO Map: https://busanpokemap.com/ 
-* Philadelphia PoGO Map: https://phillypokemap.com/ 
-* Houston PoGO Map: https://houstonpokemap.com/
-* Boston PoGO Map: https://bostonpogomap.com/ 
-* Chicago PoGO Map: https://chipokemap.com/ 
-* Vancouver PoGO Map: https://vanpokemap.com/ 
-* Toronto PoGO Map: https://torpokemap.com/ 
-* Montreal PoGO Map: https://montrealpokemap.com/ 
-* Sydney PoGO Map: https://sydneypogomap.com/ 
-* Melbourne PoGO Map: https://melpogomap.com/
-* Australia PoGO Map: https://valleymap.xyz/map.php
-* Taiwan PoGO Map: https://pkget.com/
-* Taiwan PoGO Map: https://wecatchpokemon.cdstud.io/
-* Switzerland PoGO Map: https://pg.festzeit.ch/
-* South America Region PoGO Map(s): https://beirutescan.com/
-* Germany PoGo Map: https://gomap.eu/
 
 # Ref.
-https://pokelifehacks.com/best-pokemon-go-bot-locations/
-https://www.tripzilla.com/pokemon-go-singapore-places/42333
